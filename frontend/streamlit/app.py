@@ -1,6 +1,7 @@
 import os
 import sys
 import json
+import time # 사용자 입력 후 딜레이 처리
 from datetime import datetime
 import streamlit as st
 from dotenv import load_dotenv
@@ -369,6 +370,8 @@ def main():
         st.session_state["first_loaded"] = True
         st.rerun()   # 🔥 첫 질문도 파일에 저장되도록 강제 재실행
 
+ 
+
     # ----------------------------
     # 사용자 입력 처리 (5문항 완료 전까지만)
     # ----------------------------
@@ -377,22 +380,58 @@ def main():
         user_input = st.chat_input("봉봉에게 네 마음을 이야기해줘 😊")
 
     if user_input and not st.session_state["all_answered"]:
+
         # 1) 사용자 답변 저장
         add_message("user", user_input)
 
-        # 2) 아직 질문이 남아 있으면 다음 질문 바로 추가
+        # 2) 사용자 메시지까지 먼저 화면에 표시
+        render_chat_messages()
+
+        # 3) 0.5초 텀을 줄 빈 영역 생성
+        delay_container = st.empty()
+
+        # 4) 딜레이 (0.2초)
+        time.sleep(0.5)
+
+        # 5) 다음 질문 추가
         if st.session_state["question_index"] < len(QUESTIONS):
-            send_next_question_if_needed()
+            next_q = QUESTIONS[st.session_state["question_index"]]
+            add_message("bot", next_q)
+            st.session_state["question_index"] += 1
 
-        # 3) 질문·답변 개수 모두 충족했는지 체크
-        if st.session_state["question_index"] >= len(QUESTIONS):
-            user_msgs = [m for m in st.session_state["messages"] if m["role"] == "user"]
-            if len(user_msgs) >= len(QUESTIONS):
-                st.session_state["all_answered"] = True
+            # 6) delay_container 안에 다음 질문을 출력
+            with delay_container:
+                st.markdown(
+                    f"""
+                    <div style="text-align:left;">
+                        <div style="
+                            display:inline-block;
+                            background:#f1f0f0;
+                            padding:12px 15px;
+                            border-radius:12px;
+                            margin:5px 0;
+                            max-width:70%;
+                            font-size:16px;
+                            color:#000000;">
+                            🧸 <b>봉봉</b><br>{next_q}
+                        </div>
+                    </div>
+                    """,
+                    unsafe_allow_html=True
+                )
 
-        # 4) 아직 다 안 끝났으면 화면 다시 그리기
-        if not st.session_state["all_answered"]:
+        # 7) 질문이 모두 끝났는지 확인
+        user_msgs = [m for m in st.session_state["messages"] if m["role"] == "user"]
+        if st.session_state["question_index"] >= len(QUESTIONS) and len(user_msgs) >= len(QUESTIONS):
+            st.session_state["all_answered"] = True
+
+        
+        # 8) 마지막: 전체 화면 다시 리렌더링
+        # downloads_enabled=True 상태에서는 rerun 금지!!
+        if not st.session_state.get("downloads_enabled", False):
             st.rerun()
+        
+
 
     # ----------------------------
     # (입력 처리 후) 지금까지의 대화 UI 렌더링

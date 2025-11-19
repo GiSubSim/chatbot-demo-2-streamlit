@@ -91,3 +91,50 @@
 {"session_id": "sess_001", "timestamp": "2025-11-19T10:44:37.483130", "role": "user", "text": "괜찮아?", "turn": 4}
 {"session_id": "sess_001", "timestamp": "2025-11-19T10:44:37.483326", "role": "bot", "text": "내일의 너는 어떤 모습이면 좋겠어?", "turn": 5}
 {"session_id": "sess_001", "timestamp": "2025-11-19T10:44:38.862825", "role": "user", "text": "힘내", "turn": 5}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:37:53.920610", "role": "bot", "text": "그림 속 너는 지금 무엇을 하고 있어?", "turn": 1}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:38:01.791918", "role": "user", "text": "걷고 있어", "turn": 1}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:38:01.992919", "role": "bot", "text": "그림 속 너는 지금 어떤 기분이야?", "turn": 2}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:38:06.930381", "role": "user", "text": "그냥", "turn": 2}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:38:07.131456", "role": "bot", "text": "오늘은 왜 이렇게 그리고 싶었어?", "turn": 3}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:39:17.286497", "role": "bot", "text": "그림 속 너는 지금 무엇을 하고 있어?", "turn": 1}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:39:22.126111", "role": "user", "text": "걷고 있어", "turn": 1}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:39:22.626828", "role": "bot", "text": "그림 속 너는 지금 어떤 기분이야?", "turn": 2}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:39:27.094004", "role": "user", "text": "우울해", "turn": 2}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:39:27.595142", "role": "bot", "text": "오늘은 왜 이렇게 그리고 싶었어?", "turn": 3}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:39:43.682485", "role": "user", "text": "그냥", "turn": 3}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:39:44.183962", "role": "bot", "text": "그림 속 너에게 해주고 싶은 말은 뭐야?", "turn": 4}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:39:48.707929", "role": "user", "text": "힘내라", "turn": 4}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:39:49.209647", "role": "bot", "text": "내일의 너는 어떤 모습이면 좋겠어?", "turn": 5}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:39:54.966669", "role": "user", "text": "밝은 모습", "turn": 5}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:41:48.632223", "role": "bot", "text": "그림 속 너는 지금 무엇을 하고 있어?", "turn": 1}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:41:52.329768", "role": "user", "text": "그냥", "turn": 1}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:41:52.830807", "role": "bot", "text": "그림 속 너는 지금 어떤 기분이야?", "turn": 2}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:41:55.871107", "role": "user", "text": "좋아", "turn": 2}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:41:56.372235", "role": "bot", "text": "오늘은 왜 이렇게 그리고 싶었어?", "turn": 3}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:41:58.131792", "role": "user", "text": "그냥", "turn": 3}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:41:58.633233", "role": "bot", "text": "그림 속 너에게 해주고 싶은 말은 뭐야?", "turn": 4}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:42:01.294500", "role": "user", "text": "안뇽", "turn": 4}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:42:01.796401", "role": "bot", "text": "내일의 너는 어떤 모습이면 좋겠어?", "turn": 5}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:42:04.383016", "role": "user", "text": "밝은 나", "turn": 5}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:46:23.926258", "role": "bot", "text": "그림 속 너는 지금 무엇을 하고 있어?", "turn": 1}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:46:27.998671", "role": "user", "text": "그냥", "turn": 1}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:46:28.499485", "role": "bot", "text": "그림 속 너는 지금 어떤 기분이야?", "turn": 2}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:46:35.643426", "role": "user", "text": "좋아", "turn": 2}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:46:36.144538", "role": "bot", "text": "오늘은 왜 이렇게 그리고 싶었어?", "turn": 3}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:46:40.974319", "role": "user", "text": "그냥내마음~", "turn": 3}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:46:41.475783", "role": "bot", "text": "그림 속 너에게 해주고 싶은 말은 뭐야?", "turn": 4}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:47:00.989263", "role": "user", "text": "좋아..", "turn": 4}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:47:01.491223", "role": "bot", "text": "내일의 너는 어떤 모습이면 좋겠어?", "turn": 5}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:47:05.369973", "role": "user", "text": "건강한 모습", "turn": 5}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:47:12.727629", "role": "bot", "text": "그림 속 너는 지금 무엇을 하고 있어?", "turn": 1}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:47:21.135118", "role": "user", "text": "좋아요", "turn": 1}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:47:21.636148", "role": "bot", "text": "그림 속 너는 지금 어떤 기분이야?", "turn": 2}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:47:23.387570", "role": "user", "text": "테스트중", "turn": 2}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:47:23.888871", "role": "bot", "text": "오늘은 왜 이렇게 그리고 싶었어?", "turn": 3}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:47:24.719467", "role": "user", "text": "가보자", "turn": 3}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:47:25.220901", "role": "bot", "text": "그림 속 너에게 해주고 싶은 말은 뭐야?", "turn": 4}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:47:26.130846", "role": "user", "text": "안녕", "turn": 4}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:47:26.632626", "role": "bot", "text": "내일의 너는 어떤 모습이면 좋겠어?", "turn": 5}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:47:29.255758", "role": "user", "text": "밝은모습", "turn": 5}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:47:37.155247", "role": "bot", "text": "그림 속 너는 지금 무엇을 하고 있어?", "turn": 1}
+{"session_id": "sess_001", "timestamp": "2025-11-19T16:47:41.193494", "role": "bot", "text": "그림 속 너는 지금 무엇을 하고 있어?", "turn": 1}
